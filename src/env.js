@@ -1,6 +1,7 @@
 import { createEnv } from "@t3-oss/env-nextjs";
 import { z } from "zod";
-
+//This file validates environment variables that is responsible for checking if the environment variables
+//required by the application are present and have the correct data d
 export const env = createEnv({
   /**
    * Specify your server-side environment variables schema here. This way you can ensure the app
